@@ -1,0 +1,5 @@
+train: C:/Users/lovel/Downloads/demo/demo/detected_frames/train/images
+val:   C:/Users/lovel/Downloads/demo/demo/detected_frames/valid/images
+
+nc: 2
+names: ['gun', 'knife']

@@ -1,0 +1,55 @@
+
+==========================
+Multi-Model YOLO Detection Project
+==================================
+
+1. Python:
+
+   * Version: 3.10 – 3.11 (compatible with Ultralytics YOLOv8)
+
+2. Libraries / Packages:
+
+   * ultralytics        → YOLOv8 model loading and detection
+   * opencv-python      → Webcam capture, video display, bounding boxes, saving frames
+   * numpy              → Array operations and combining frames
+   * datetime           → Timestamping object detections
+   * os                 → File/folder operations
+
+   Installation Command:
+   pip install ultralytics opencv-python numpy
+
+3. Models:
+
+   * best.pt            → Custom trained YOLO model
+   * yolov8m.pt         → YOLOv8 medium pretrained model
+   * yolov8s.pt         → YOLOv8 small pretrained model
+
+4. Hardware:
+
+   * Webcam             → For real-time video capture (default index 0)
+   * NVIDIA GPU (optional but recommended) → Faster detection
+   * CPU                → Works, slower for real-time
+
+5. Folder Structure:
+   C:\Users\lovel\Downloads\demo\demo
+   ├─ best.pt
+   ├─ yolov8m.pt
+   ├─ yolov8s.pt
+   ├─ detected_frames
+   │   └─ runs\detect\multi_model
+   └─ main.py
+
+6. Code Features:
+
+   * Main window shows live video feed with bounding boxes
+   * Small side panel shows scrollable list of unique detected objects
+   * Newly detected objects highlighted in red
+   * Records first detection time for each object
+   * Automatically saves frames in SAVE_DIR
+   * Adjustable detection settings:
+
+     * CONF_THRESHOLD
+     * FRAME_SKIP
+     * MAX_LINES
+
+==========================
